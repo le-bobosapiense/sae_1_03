@@ -97,7 +97,7 @@ float calculer_aire(float coords[], int nb_piquets) {
 
         somme += (xi * yj - xj * yi);
     }
-    return fabsf(somme / 2.0f);
+    return fabsf(somme / 2.0f); // valeur absolue transforme les valeurs négatives en positif 
 }
 
 
